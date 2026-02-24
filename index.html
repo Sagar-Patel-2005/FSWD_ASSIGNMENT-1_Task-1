@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sagarkumar Patel | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        .mobile-menu { transition: transform 0.3s ease-in-out; }
+        .mobile-menu.hidden-custom { transform: translateX(100%); }
+    </style>
+</head>
+<body class="bg-[#0f172a] text-slate-300 font-sans selection:bg-blue-500/30 overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 bg-[#0f172a]/90 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white tracking-tighter">S<span class="text-blue-500">P</span></a>
+            
+            <div class="hidden md:flex space-x-10 text-sm uppercase tracking-widest font-semibold">
+                <a href="#about" class="hover:text-blue-400 transition">About</a>
+                <a href="#projects" class="hover:text-blue-400 transition">Projects</a>
+                <a href="#skills" class="hover:text-blue-400 transition">Skills</a>
+                <a href="#contact" class="text-blue-400 border border-blue-400/50 px-4 py-1 rounded-full hover:bg-blue-400 hover:text-white transition">Contact</a>
+            </div>
+
+            <button id="menu-btn" class="md:hidden text-white text-2xl focus:outline-none">
+                <i class="fa-solid fa-bars-staggered" id="menu-icon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div id="mobile-menu" class="fixed inset-0 z-40 bg-[#0f172a] flex flex-col items-center justify-center space-y-8 text-xl uppercase tracking-widest font-bold hidden md:hidden">
+        <a href="#about" class="mobile-link hover:text-blue-400">About</a>
+        <a href="#projects" class="mobile-link hover:text-blue-400">Projects</a>
+        <a href="#skills" class="mobile-link hover:text-blue-400">Skills</a>
+        <a href="#contact" class="mobile-link text-blue-400">Contact</a>
+    </div>
+
+    <section id="about" class="min-h-screen flex items-center justify-center px-6 pt-20">
+        <div class="max-w-4xl text-center">
+            <h2 class="text-blue-400 font-mono mb-4 text-base md:text-lg">Hi, my name is</h2>
+            <h1 class="text-4xl md:text-8xl font-bold text-white mb-6 leading-tight">Sagarkumar Patel.</h1>
+            <h3 class="text-2xl md:text-5xl font-bold text-slate-400 mb-8 leading-tight">Mobile Developer & Aspiring Backend Engineer.</h3>
+            <p class="text-base md:text-xl max-w-2xl mx-auto mb-12">
+                Specializing in building high-performance mobile applications with <span class="text-white">Flutter</span>. Currently expanding my expertise into <span class="text-white">Node.js, Express, and MongoDB</span>.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#projects" class="px-8 py-3 bg-blue-600 text-white font-bold rounded hover:bg-blue-700 transition">View My Work</a>
+                <a href="#contact" class="px-8 py-3 border border-slate-700 font-bold rounded hover:bg-slate-800 transition">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="flex items-center gap-4 mb-12">
+            <h2 class="text-2xl md:text-3xl font-bold text-white">Projects</h2>
+            <div class="h-[1px] bg-slate-700 flex-grow"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="group bg-[#1e293b] p-6 md:p-8 rounded-xl border border-transparent hover:border-blue-500/50 transition-all shadow-2xl">
+                <div class="flex justify-between items-start mb-6 text-blue-400">
+                    <i class="fa-solid fa-wallet text-3xl md:text-4xl"></i>
+                    <a href="https://github.com/sagar/expense-tracker" target="_blank" class="text-xl hover:text-white transition"><i class="fa-brands fa-github"></i></a>
+                </div>
+                <h3 class="text-xl md:text-2xl font-bold text-white mb-4 group-hover:text-blue-400 transition">Expense Tracker App</h3>
+                <p class="text-sm md:text-base text-slate-400 mb-6">A mobile application developed in Flutter and Dart that helps users manage and track daily expenses.</p>
+                <div class="flex flex-wrap gap-3 font-mono text-xs text-blue-300">
+                    <span class="bg-[#0f172a] px-3 py-1 rounded text-[10px] md:text-xs">Flutter</span>
+                    <span class="bg-[#0f172a] px-3 py-1 rounded text-[10px] md:text-xs">Dart</span>
+                </div>
+            </div>
+
+            <div class="group bg-[#1e293b] p-6 md:p-8 rounded-xl border border-transparent hover:border-emerald-500/50 transition-all shadow-2xl">
+                <div class="flex justify-between items-start mb-6 text-emerald-400">
+                    <i class="fa-solid fa-lightbulb text-3xl md:text-4xl"></i>
+                    <a href="https://github.com/sagar/quiz-app" target="_blank" class="text-xl hover:text-white transition"><i class="fa-brands fa-github"></i></a>
+                </div>
+                <h3 class="text-xl md:text-2xl font-bold text-white mb-4 group-hover:text-emerald-400 transition">Quiz Master App</h3>
+                <p class="text-sm md:text-base text-slate-400 mb-6">An interactive quiz application featuring randomized answer logic and state management.</p>
+                <div class="flex flex-wrap gap-3 font-mono text-xs text-emerald-300">
+                    <span class="bg-[#0f172a] px-3 py-1 rounded text-[10px] md:text-xs">Flutter</span>
+                    <span class="bg-[#0f172a] px-3 py-1 rounded text-[10px] md:text-xs">Dart</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="flex items-center gap-4 mb-12">
+            <h2 class="text-2xl md:text-3xl font-bold text-white">Skills</h2>
+            <div class="h-[1px] bg-slate-700 flex-grow"></div>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <div>
+                    <div class="flex justify-between mb-2">
+                        <span class="text-white text-sm font-bold">Flutter / Mobile</span>
+                        <span class="text-blue-400 text-sm">90%</span>
+                    </div>
+                    <div class="w-full bg-slate-800 rounded-full h-2">
+                        <div class="bg-blue-500 h-2 rounded-full" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex justify-between mb-2 text-sm">
+                        <span class="text-white font-bold">Tailwind / Frontend</span>
+                        <span class="text-blue-400">80%</span>
+                    </div>
+                    <div class="w-full bg-slate-800 rounded-full h-2">
+                        <div class="bg-blue-500 h-2 rounded-full" style="width: 80%"></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex justify-between mb-2 text-sm text-emerald-400">
+                        <span class="font-bold">Node.js / Backend</span>
+                        <span>Learning...</span>
+                    </div>
+                    <div class="w-full bg-slate-800 rounded-full h-2">
+                        <div class="bg-emerald-500 h-2 rounded-full" style="width: 45%"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="bg-slate-800/50 p-4 rounded text-center text-xs font-mono border border-slate-700">Firebase</div>
+                <div class="bg-slate-800/50 p-4 rounded text-center text-xs font-mono border border-slate-700">SQLite</div>
+                <div class="bg-slate-800/50 p-4 rounded text-center text-xs font-mono border border-slate-700">Git/GitHub</div>
+                <div class="bg-slate-800/50 p-4 rounded text-center text-xs font-mono border border-slate-700">REST API</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-32 px-6 text-center max-w-2xl mx-auto">
+        <h2 class="text-blue-400 font-mono mb-4">What's Next?</h2>
+        <h2 class="text-3xl md:text-5xl font-bold text-white mb-12">Get In Touch</h2>
+        <form action="mailto:sagarpatel24by7@gmail.com" method="POST" enctype="text/plain" class="space-y-4 text-left bg-[#1e293b] p-6 md:p-8 rounded-xl border border-slate-700">
+            <input type="text" placeholder="Name" required class="w-full bg-[#0f172a] border border-slate-700 p-4 rounded focus:border-blue-500 outline-none transition text-white">
+            <input type="email" placeholder="Email" required class="w-full bg-[#0f172a] border border-slate-700 p-4 rounded focus:border-blue-500 outline-none transition text-white">
+            <textarea placeholder="Message" rows="5" required class="w-full bg-[#0f172a] border border-slate-700 p-4 rounded focus:border-blue-500 outline-none transition text-white"></textarea>
+            <button type="submit" class="w-full py-4 border-2 border-blue-500 text-blue-500 font-bold rounded hover:bg-blue-500 hover:text-white transition-all">Send Email</button>
+        </form>
+    </section>
+
+    <footer class="py-10 text-center border-t border-slate-800 px-6">
+        <p class="font-mono text-xs text-slate-500 italic">Designed & Built by Sagarkumar Mahendrabhai Patel</p>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMenu() {
+            mobileMenu.classList.toggle('hidden');
+            // Switch icons between bars and X
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.classList.replace('fa-xmark', 'fa-bars-staggered');
+                document.body.style.overflow = 'auto'; // Re-enable scrolling
+            } else {
+                menuIcon.classList.replace('fa-bars-staggered', 'fa-xmark');
+                document.body.style.overflow = 'hidden'; // Disable scrolling when menu open
+            }
+        }
+
+        menuBtn.addEventListener('click', toggleMenu);
+
+        // Close menu when a link is clicked
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', toggleMenu);
+        });
+    </script>
+
+</body>
+</html>
